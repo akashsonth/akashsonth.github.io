@@ -193,6 +193,31 @@ span.highlight {
   line-height: 1.3;
 }
 
+.service-section h2 {
+  margin-bottom: 20px;
+}
+
+.service-section p {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.service-section .service-block {
+  margin-bottom: 24px;
+}
+
+.service-section .service-entry {
+  margin: 0 0 28px;
+}
+
+.service-section strong {
+  font-size: inherit;
+}
+
+.service-link {
+  color: #1772d0;
+}
+
 @media (max-width: 600px) {
   .logo-section {
     --logo-spacing-x: 16px;
